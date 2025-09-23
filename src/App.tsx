@@ -1,11 +1,19 @@
-import Teste from './Teste'
-import GlobalStyle from './styles'
+import Projetos from './containers/Projetos'
+import Sidebar from './containers/sidebar'
+import Sobre from './containers/Sobre'
+import GlobalStyle, { Container } from './styles'
 
 function App() {
   return (
     <div className="App">
       <GlobalStyle />
-      <Teste />
+      <Container>
+        <Sidebar />
+        <main>
+          <Sobre />
+          <Projetos />
+        </main>
+      </Container>
     </div>
   )
 }
